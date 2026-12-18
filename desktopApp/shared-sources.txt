@@ -1,0 +1,44 @@
+# Files from app/src/main/java compiled unchanged into the Windows app.
+# They keep living in the Android app; this list grows as more of it is made portable.
+# Android APIs they touch are provided by desktopApp/src/main/kotlin/android*/ (small JVM versions).
+chromahub/rhythm/app/features/streaming/data/provider/SubsonicApiClient.kt
+chromahub/rhythm/app/features/streaming/data/provider/StreamingProviderModels.kt
+chromahub/rhythm/app/shared/data/model/LyricsData.kt
+chromahub/rhythm/app/shared/presentation/theme/Color.kt
+chromahub/rhythm/app/djmix/DeckSource.kt
+chromahub/rhythm/app/djmix/DjMixRenderer.kt
+chromahub/rhythm/app/djmix/DjPlan.kt
+chromahub/rhythm/app/djmix/DjSetAudio.kt
+chromahub/rhythm/app/util/GsonUtils.kt
+chromahub/rhythm/app/shared/data/model/AutoEQProfile.kt
+chromahub/rhythm/app/infrastructure/audio/RhythmAudioProcessor.kt
+chromahub/rhythm/app/infrastructure/audio/dsp/RhythmDoubleDspPipeline.kt
+chromahub/rhythm/app/infrastructure/audio/viper/ViperAudioConfig.kt
+chromahub/rhythm/app/infrastructure/audio/viper/ViperAudioProcessor.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/BassEffects.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/BiquadFilter.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/Crossover.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/FastConvolver.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/FftProcessor.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/Harmonics.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/HeadphoneCorrection.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/LevelEffects.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/PeakLimiter.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/SpatialEffects.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/Stage.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/TubeStage.kt
+chromahub/rhythm/app/infrastructure/audio/viper/dsp/WavIrParser.kt
+chromahub/rhythm/app/infrastructure/audio/peq/PeqModel.kt
+chromahub/rhythm/app/infrastructure/audio/peq/ParametricEqProcessor.kt
+chromahub/rhythm/app/infrastructure/audio/peq/PeqFitter.kt
+chromahub/rhythm/app/infrastructure/audio/peq/RhythmParametricEqAudioProcessor.kt
+chromahub/rhythm/app/shared/data/model/Transition.kt
+chromahub/rhythm/app/infrastructure/service/player/automix/AutoMixCamelotClassifier.kt
+chromahub/rhythm/app/infrastructure/service/player/automix/SmartTransitionPlanner.kt
+chromahub/rhythm/app/visualizer/SongMap.kt
+chromahub/rhythm/app/autodj/TrackProfile.kt
+chromahub/rhythm/app/autodj/AutoDjPlanner.kt
+chromahub/rhythm/app/autodj/SongGrid.kt
+chromahub/rhythm/app/autodj/SongGridModel.kt
+chromahub/rhythm/app/djmix/DjSetPlanner.kt
+chromahub/rhythm/app/infrastructure/service/player/automix/TrackAnalyzer.kt

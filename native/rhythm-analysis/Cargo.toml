@@ -1,0 +1,12 @@
+[package]
+name = "rhythm-analysis"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Rhythm's offline song analyser: beat grid, BPM, sections, phrases and drops (used by Auto DJ and the visualizer)"
+
+[lib]
+name = "rhythm_analysis"
+
+[dependencies]
+realfft = "3.4"

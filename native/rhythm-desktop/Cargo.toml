@@ -1,0 +1,26 @@
+[package]
+name = "rhythm-desktop"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Native side of Rhythm for Windows: FLAC/MP3/AAC decode (symphonia), WASAPI output (shared or exclusive), DPAPI secrets, JNI"
+
+[lib]
+name = "rhythm_desktop"
+crate-type = ["cdylib", "rlib"]
+
+# versions checked on crates.io 2026-12-17. jni and symphonia stay on the lines rhythm-viz uses.
+[dependencies]
+jni = { version = "0.21.1", default-features = false }
+symphonia = { version = "0.5.5", default-features = false, features = ["flac", "mp3", "aac", "isomp4", "wav", "pcm", "ogg", "vorbis", "alac"] }
+wasapi = "0.28.0"
+# Rhythm's song analyser (beat grid, sections), used by Auto DJ
+rhythm-analysis = { path = "../rhythm-analysis" }
+# same windows version wasapi 0.28 uses, so only one copy is built
+windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_Security_Cryptography", "Win32_System_Memory", "Win32_System_Com", "Win32_System_WinRT", "Foundation", "Media"] }
+
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
